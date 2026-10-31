@@ -60,7 +60,5 @@
     # --- Apps ---
     "e" = "zed";
     "v" = "nvim";
-    "dsh" = "node --expose-internals ~/.npm-global/bin/dsh";
-    "dsh-tui" = "node --expose-internals ~/.npm-global/bin/dsh --profile tui";
   };
 }

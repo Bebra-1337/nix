@@ -19,7 +19,6 @@ in
 {
   boot = {
     consoleLogLevel = 0;
-    initrd.verbose = false;
     loader = {
       systemd-boot.enable = false;
       efi.canTouchEfiVariables = true;

@@ -2,6 +2,7 @@
 
 {
   home.packages = with pkgs; [
+    deepseek-harness
     rustdesk-flutter
     #pince
     freecad-wayland
