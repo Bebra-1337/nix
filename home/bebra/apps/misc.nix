@@ -4,7 +4,6 @@
   home.packages = with pkgs; [
     # Extra tools
     satty
-    deadlock-mod-manager
     remmina
 
     # --- Phone (KDE Connect + noctalia phone-operate) ---

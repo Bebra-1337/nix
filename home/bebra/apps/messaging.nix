@@ -15,10 +15,9 @@
   #programs.discord-overlay.enable = true;
 
   home.packages = with pkgs; [
-    discord-canary
-    # (discord.override {
-    #   withVencord = true;
-    #   withOpenASAR = true; # faster app.asar replacement
-    # })
+    (discord.override {
+      withVencord = true;
+      withOpenASAR = false; # faster app.asar replacement
+    })
   ];
 }
