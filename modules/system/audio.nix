@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   # PipeWire — modern low-latency audio
@@ -19,9 +19,5 @@
   security.pam.loginLimits = [
     { domain = "@audio"; item = "rtprio";  type = "-"; value = "95"; }
     { domain = "@audio"; item = "memlock"; type = "-"; value = "unlimited"; }
-  ];
-
-  environment.systemPackages = with pkgs; [
-    pwvucontrol
   ];
 }

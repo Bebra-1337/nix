@@ -3,9 +3,6 @@
 {
   # --- Unfree packages ---
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.permittedInsecurePackages = [
-    "pnpm-9.15.9"
-  ];
 
   nix = {
     settings = {

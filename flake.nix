@@ -26,11 +26,8 @@
       url = "github:hyprwm/Hyprland";
     };
 
-    # ── hyprcapture удален отсюда ──
-
     bebrasoundcloud = {
       url = "github:Bebra-1337/soundcloud-rpc";
-      # TODO: перенести на github-репо для воспроизводимости
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -63,10 +60,12 @@
 
     # Внутриигровой оверлей Discord (Vulkan-слой + Vencord-плагин).
     # После коммита в ~/discord-overlay: nix flake update discord-overlay
-    discord-overlay = {
-      url = "git+file:///home/bebra/discord-overlay?ref=main";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # Отключено: programs.discord-overlay.enable тоже закомментирован
+    # (home/bebra/apps/messaging.nix) — включать только вместе.
+    # discord-overlay = {
+    #   url = "git+file:///home/bebra/discord-overlay?ref=main";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
 
     # Soundboard: звуки в микрофон в обход EasyEffects (PipeWire).
     # После коммита в ~/Projects/soundpad: nix flake update soundpad
@@ -123,9 +122,12 @@
                 backupFileExtension = "backup";
                 extraSpecialArgs = { inherit inputs username flakeDir; };
                 sharedModules = [
-                  inputs.hyprland.homeManagerModules.default
+                  # Hyprland flake больше не предоставляет Home Manager модуль —
+                  # используется wayland.windowManager.hyprland из самого Home Manager,
+                  # а пакеты приходят из NixOS-модуля programs.hyprland (package/portalPackage = null).
                   inputs.noctalia.homeModules.default
-                  inputs.discord-overlay.homeManagerModules.default
+                  # discord-overlay выключен: см. закомментированный input выше
+                  # inputs.discord-overlay.homeManagerModules.default
                 ];
                 users.bebra = homeModule;
               };
@@ -142,7 +144,7 @@
         # ── Stage 2: Full config (run after VPN is up) ──
         # sudo nixos-rebuild switch --flake .#BEBRA-PC
         BEBRA-PC =
-          mkSystem ({ ... }: { }) # no extra system module needed
+          mkSystem ({ ... }: { })
             (import ./home/bebra/default.nix);
       };
     };

@@ -17,14 +17,9 @@
   };
 
   # Console keyboard layout
+  # (раскладка Wayland задаётся в ~/.config/hypr/input.lua)
   console = {
     font = "Lat2-Terminus16";
     keyMap = "us";
-  };
-
-  # Wayland keyboard handled by Hyprland directly
-  services.xserver.xkb = {
-    layout = "us,ru";
-    options = "grp:alt_shift_toggle";
   };
 }

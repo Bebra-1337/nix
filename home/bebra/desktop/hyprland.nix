@@ -29,8 +29,7 @@
 
     grimblast # fallback
 
-    # Audio control (replaces pavucontrol)
-    hyprpwcenter
+    # Media control
     playerctl
 
     # Screen color temperature

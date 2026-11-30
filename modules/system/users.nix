@@ -12,7 +12,6 @@
       "input"
       "plugdev"
       "libvirtd"
-      "tty"
       "ydotool"
       "i2c"
     ];

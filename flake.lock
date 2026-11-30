@@ -87,27 +87,6 @@
         "type": "github"
       }
     },
-    "discord-overlay": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1790517169,
-        "narHash": "sha256-9oWpRyS0CoGQBuPyq/VQrKKV3h/WaI+csuKg4kPaFK4=",
-        "ref": "main",
-        "rev": "7d2d873461583b7662c8ce660a11ae9ea00e9444",
-        "revCount": 4,
-        "type": "git",
-        "url": "file:///home/bebra/discord-overlay"
-      },
-      "original": {
-        "ref": "main",
-        "type": "git",
-        "url": "file:///home/bebra/discord-overlay"
-      }
-    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -696,7 +675,6 @@
     "root": {
       "inputs": {
         "bebrasoundcloud": "bebrasoundcloud",
-        "discord-overlay": "discord-overlay",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
         "llm-agents": "llm-agents",

@@ -4,7 +4,6 @@
   # Открываем порты под конфиг VPN (контроллер 9097 + прокси порты) и доверяем TUN-интерфейсу
   networking.firewall = {
     trustedInterfaces = [
-      "mihomo"
       "Mihomo"
     ];
     allowedTCPPorts = [

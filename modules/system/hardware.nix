@@ -10,11 +10,7 @@
   hardware.i2c.enable = true;
   environment.systemPackages = [ pkgs.ddcutil ];
 
-  hardware.bluetooth = {
-    enable = true;
-    powerOnBoot = true;
-    settings.Policy.AutoEnable = true;
-  };
+  hardware.bluetooth.enable = true;
 
   services.blueman.enable = true;
 

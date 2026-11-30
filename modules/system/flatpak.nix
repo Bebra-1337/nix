@@ -16,7 +16,6 @@
     packages = [
       # --- Приложения ---
       "com.github.tchx84.Flatseal"
-      "io.github.Soundux"
       "io.github.flattool.Warehouse"
       "org.vinegarhq.Sober"
       "org.vinegarhq.Vinegar"
@@ -32,7 +31,6 @@
             "~/.icons:ro"
             "~/.local/share/icons:ro"
             "xdg-config/gtk-3.0:ro"
-            "/home/bebra/.themes:ro"
             "/run/current-system/sw/share/themes:ro"
             "~/.local/share/themes:ro"
             "/nix/store:ro"
@@ -40,7 +38,7 @@
           ];
         };
         Environment = {
-          GTK_THEME = "adw-gtk3";
+          GTK_THEME = "adw-gtk3-dark";
           ICON_THEME = "yet-another-monochrome-icon-set";
         };
       };
@@ -66,20 +64,6 @@
       "com.github.tchx84.Flatseal" = {
         Context = {
           filesystems = [ "/var/lib/flatpak/overrides:ro" ];
-        };
-      };
-
-      "io.github.Soundux" = {
-        Context = {
-          # Переключаем на Wayland — без X11 libwnck не инициализируется и не крашится
-          sockets = [ "wayland" "!x11" ];
-          filesystems = [ "xdg-run/wayland-1" ];
-        };
-        Environment = {
-          GDK_BACKEND = "wayland";
-          WAYLAND_DISPLAY = "wayland-1";
-          # Adwaita содержит PNG-иконки внутри контейнера — не требует glycin-svg
-          ICON_THEME = "Adwaita";
         };
       };
     };
