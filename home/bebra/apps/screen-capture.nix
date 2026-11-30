@@ -3,6 +3,7 @@
 {
   # --- Noctalia Screen Toolkit + bebra/snip (github.com/Bebra-1337/snip) ---
   home.packages = with pkgs; [
+    grim # snip: снимок по геометрии/монитору (grimblast только обёртка над grim и -g/-o не принимает)
     slurp
     hyprpicker
     (tesseract.override {
