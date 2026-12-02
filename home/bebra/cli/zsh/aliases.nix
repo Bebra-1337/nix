@@ -22,7 +22,9 @@
     "g" = "git";
     "gs" = "git status";
     "ga" = "git add";
-    "gc" = "git commit";
+    # gc "сообщение" -> git commit -m "сообщение"
+    # (флаги git не подмешиваются: сначала стейджим через ga -A, потом gc "msg")
+    "gc" = "git commit -m";
     "gp" = "git push";
     "gpl" = "git pull";
     "gd" = "git diff";
