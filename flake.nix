@@ -69,10 +69,14 @@
 
     # Soundboard: звуки в микрофон в обход EasyEffects (PipeWire).
     # После коммита в ~/Projects/soundpad: nix flake update soundpad
-    soundpad = {
-      url = "git+file:///home/bebra/Projects/soundpad?ref=main";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # ОТКЛЮЧЕНО при переезде 2026-12-02: инпут ссылался на локальный путь
+    # (~/Projects/soundpad), которого не будет на новой системе.
+    # Бэкап репозитория: /mnt/storage/_migration/soundpad/.
+    # Пакет в home/bebra/apps/misc.nix тоже закомментирован — включать вместе.
+    # soundpad = {
+    #   url = "git+file:///home/bebra/Projects/soundpad?ref=main";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
   };
 
   outputs =
@@ -88,7 +92,7 @@
       flakeDir = "/home/bebra/nix";
 
       bebrasoundcloudOverlay = inputs.bebrasoundcloud.overlays.default; # даёт pkgs.soundcloud-rpc
-      soundpadOverlay = inputs.soundpad.overlays.default; # даёт pkgs.soundpad
+      # soundpadOverlay = inputs.soundpad.overlays.default; # даёт pkgs.soundpad (отключено)
       antigravity-cliOverlay = import ./overlays/antigravity-cli.nix;
       millenniumOverlay = inputs.millennium.overlays.default;
       davinciResolveOverlay = import ./overlays/davinci-resolve.nix;
@@ -103,7 +107,7 @@
             {
               nixpkgs.overlays = [
                 bebrasoundcloudOverlay
-                soundpadOverlay
+                # soundpadOverlay # отключено: локальный инпут
                 antigravity-cliOverlay
                 millenniumOverlay
                 davinciResolveOverlay

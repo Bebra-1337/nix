@@ -20,7 +20,7 @@
     soundcloud-rpc
 
     # --- Soundboard ---
-    soundpad
+    # soundpad # отключено при переезде: инпут git+file в flake.nix закомментирован
 
     # --- Torrents ---
     qbittorrent

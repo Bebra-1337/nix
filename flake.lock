@@ -40,11 +40,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795964211,
-        "narHash": "sha256-HhPPhW0OCeEYFV9UU7Y28tR51IVLSatlq3IaN34MYGg=",
+        "lastModified": 1796061988,
+        "narHash": "sha256-Q+E9gAgp0t4lwq3CQbK+F3Sg5HSMXozC9EZ+uJ1vuO4=",
         "owner": "Bebra-1337",
         "repo": "soundcloud-rpc",
-        "rev": "583d1e2c4da3f8097e9f0456ac7d1bae4686b180",
+        "rev": "63195445f1da08c7845817457a92a4d336313010",
         "type": "github"
       },
       "original": {
@@ -131,11 +131,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -220,11 +220,11 @@
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1795980735,
-        "narHash": "sha256-FSyz66v9u+/14vhQswJpXqy33zkzg0zPCWHZLHS1jL0=",
+        "lastModified": 1796053875,
+        "narHash": "sha256-bkUWYHqFVOTax9WD9X6VtiLzem86vV9StFgHxrqYzrM=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "f27119f9d896f37d84fdf325e8a361b3f68fd9a9",
+        "rev": "ed339718c7570eccb0ee5e79d60a4932132c4b22",
         "type": "github"
       },
       "original": {
@@ -471,11 +471,11 @@
         "treefmt-nix": "treefmt-nix"
       },
       "locked": {
-        "lastModified": 1795940014,
-        "narHash": "sha256-4b3ruDKTtkiwe87hAB37LqNFZ7850sPsMruqT4h7pFo=",
+        "lastModified": 1796023183,
+        "narHash": "sha256-ztHGYLB6srW8YYeEIFwNIkO5GxJb9gZnSoTh1c2t6d4=",
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "rev": "258e063b4dc28f433c3e3a3ec490905a466513ae",
+        "rev": "e9bd83900ed60d13f70c85a69de5d7e39d2fe2bd",
         "type": "github"
       },
       "original": {
@@ -617,11 +617,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1795984237,
-        "narHash": "sha256-U9ykN6rlGEVK2Hye0b89ET6G2fJ67m/BR3J1axkyFCY=",
+        "lastModified": 1796075258,
+        "narHash": "sha256-X7z0UIxoFx94cK7vYrHqZBiLJT0hzRcmLyl0S98/AYY=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "e02e6176fe8fd06b5721b37fc62644e26f7d3829",
+        "rev": "66e7d017d8a870079929f1c80636122f174233cf",
         "type": "github"
       },
       "original": {
@@ -683,8 +683,7 @@
         "nixpkgs": "nixpkgs_3",
         "noctalia": "noctalia",
         "noctalia-greeter": "noctalia-greeter",
-        "sops-nix": "sops-nix",
-        "soundpad": "soundpad"
+        "sops-nix": "sops-nix"
       }
     },
     "sops-nix": {
@@ -705,27 +704,6 @@
         "owner": "Mic92",
         "repo": "sops-nix",
         "type": "github"
-      }
-    },
-    "soundpad": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791799748,
-        "narHash": "sha256-JF4EHnoDF7aFccc/IEzduZ1XgI+k7MCsowk8IX2dTTk=",
-        "ref": "main",
-        "rev": "b4fe239cc79661f49b1711d297ba61876f080cbc",
-        "revCount": 7,
-        "type": "git",
-        "url": "file:///home/bebra/Projects/soundpad"
-      },
-      "original": {
-        "ref": "main",
-        "type": "git",
-        "url": "file:///home/bebra/Projects/soundpad"
       }
     },
     "systems": {
