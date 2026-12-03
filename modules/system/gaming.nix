@@ -1,6 +1,10 @@
 { pkgs, ... }:
 
 {
+
+
+
+
   programs.steam = {
     enable = true;
     package = pkgs.millennium-steam;
@@ -27,6 +31,7 @@
   };
 
   environment.systemPackages = with pkgs; [
+    epic-games-launcher
     mangohud
     heroic
     wine-staging

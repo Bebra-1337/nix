@@ -25,7 +25,7 @@
 
 
   home.sessionVariables = {
-    EDITOR = "zed";
+    EDITOR = "zeditor";
     VISUAL = "zed";
     TERMINAL = "kitty";
     BROWSER = "vivaldi";
