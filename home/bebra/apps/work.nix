@@ -7,5 +7,7 @@
     freecad-wayland
     davinci-resolve-studio
     gimp
+    photocraft
+    soundcraft
   ];
 }
